@@ -64,6 +64,13 @@ body {
     padding: 10px;
 }
 
+@media (max-width: 700px){
+    .grid-container,
+    #simExtern{
+        grid-template-columns: 1fr;
+    }
+}
+
 p{
     font-family: "", sans-serif;
 }
@@ -72,10 +79,12 @@ p{
 #intro {
     font-size: 15px;
     font-family: "", sans-serif;
+    text-align: justify;
+
     color: #ffff;
+
     padding-left: 10px;
     margin-right: 10px;
-    text-align: justify;
 }
 
 
@@ -111,6 +120,7 @@ h3{
     font-weight: bold;
     color: #ffffff;
     margin-left: 12px;
+    margin-right: 10px;
     margin-top: 10px;
     text-align: justify;
     
@@ -200,7 +210,7 @@ canvas {
 .fullSim {
     margin-right: 10px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(418px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 418px), 1fr));
     grid-template-rows: repeat(auto-fit, 1fr);
     gap: 7px;
     
@@ -332,12 +342,8 @@ canvas {
 
 .imputsSim{
     position: relative;
-    bottom: 12px;
-    
-    
+    bottom: 12px;    
 }
-
-
 
 
 .datos-simulacion {
@@ -354,7 +360,7 @@ canvas {
     position: relative;
     
     width: 97%;
-    height: 150px;
+    height: 190px;
 
 
     display: grid;
@@ -362,18 +368,6 @@ canvas {
     gap: 12px;
 
     
-}
-
-
-
-.datos-simulacion h3 {
-    grid-column: 1 / -1;
-    margin: 0 0 10px;
-    margin-bottom: 0px;
-
-    padding-top: 3px;
-    padding-left: 5px;
-    clip-path: polygon(0% 0%,calc(100% - 16px) 0%, 100% 50%, calc(100% - 0px) 100%, 0% 100%);
 }
 
 .datos-simulacion label {
