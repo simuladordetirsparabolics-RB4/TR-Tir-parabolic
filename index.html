@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html>
+    <head>
+        
+        <link rel="stylesheet" href="style.css">
+        <title>Simulador de tirs parabòlics</title>
+        <link rel="icon" href="LogoSimulador.png" type="image/png">
+    </head>
+    
+    <body>
+        
+        <div id="topLine">
+            <img src="LogotipWeb.png" alt="Logo del simulador" id="logo">
+            <h1 id="cap">Simulador de tirs parabòlics</h1>
+        </div>
+        <b><p id="intro">Un tir parabòlic és un moviment curvilíni de un cos que es llança formant un angle amb l'horitzontal (terra), així creant una paràbola amb el seu recorregut.</p></b>
+        
+        
+
+        <div class="fullSim">
+            <div class="dibuix">
+                <canvas id="canvas" width="800" height="400"></canvas>
+            </div>
+
+
+
+            <div class="buttonBox" id="caixa_1">
+
+                <div class ="simInputs">
+                    <p class="simLabel" id="veve">Velocitat inicial (m/s):</p>
+                    <p class="simLabel" id="anan">Angle de llançament (graus):</p>
+                    <input  type="number" class="imputsSim" id="vSimulador" placeholder="30 m/s">
+                    
+                    <input  type="number" class="imputsSim" id="angSim" placeholder="45 graus">
+                    <p class="simLabel" id="alal">Altura inicial (m):</p>
+                    <br>
+                    <input  type="number" class="imputsSim" id="aSim" placeholder="0 metres">
+                    
+                    <button id = "ajudaBtn" onclick="ajuda()">?</button>
+                    
+                    <br id="smileBr" hidden>
+                    <img src="smile_face1.png" alt="cara sonrient" id="smile">
+
+                    <dialog id="ajuda" class="ajuda">
+                        <p>Utilitza les caixes de text per introduir els valors del tir que vols simular. En cas de no introduir cap valor es simularà amb valors predeterminats (V=30m/s; angle=45 graus; h0=0m).</p>
+                        <button id="tancar" onclick="tancarAjuda()">Tancar</button></b>
+                    </dialog>
+                </div>
+
+                
+                <div class ="simbuttons">
+                    <button  id="iniciar">Iniciar</button>
+                    <button  id="reiniciar">Reiniciar</button>
+                </div>
+
+
+            </div>
+
+            
+        </div>
+
+        <div id="simExtern">
+            
+                <details id="acordeon1" class="acordeon">
+                    <summary id="dadesAcordeon">Dades del projectil</summary>
+                        <div class="datos-simulacion">
+
+                            <label id="tiempoLabel">Temps: 0 s</label>
+                            <label id="posXLabel">Posició X: 0 m</label>
+                            <label id="posYLabel">Altura: 0 m</label>
+
+                            <label id="vxLabel">Velocitat X: 0 m/s</label>
+                            <label id="vyLabel">Velocitat Y: 0 m/s</label>
+                            <label id="velocidadLabel">Velocitat total: 0 m/s</label>
+
+                            <label id="gravedadLabel">Gravetat: 9.81 m/s²</label>
+                        </div>
+                </details>
+
+            <details id="acordeon2" class="acordeon">
+                <summary id="simulacio">Llegenda</summary>
+                <div class="llegenda">
+                    <p class="fletxa" id="fletxa_roja"><span style="color: #ff5252;">▉ </span>Fletxa vermella: força de gravetat (g)</p>
+                    <p class="fletxa" id="fletxa_blava"><span style="color: #4A90E2;">▉ </span>Fletxa blava: velocitat total (v)</p>
+                    <p class="fletxa" id="fletxa_verda"><span style="color: #4CAF50;">▉ </span>Fletxa verda: velocitat en l'eix Y (vy)</p>
+                    <p class="fletxa" id="fletxa_morada"> <span style="color: #9C27B0;">▉ </span>Fletxa morada: velocitat en l'eix X (vx)</span></p> 
+                </div>
+            </details>
+        </div>
+
+        <dialog id="ajuda" class="ajuda">
+                <p>Utilitza les caixes de text per introduir els valors del tir que vols simular. En cas de no introduir cap valor es simularà amb valors predeterminats (V=30m/s; angle=45 graus; h0=0m).</p>
+            </dialog>
+        
+        <br>
+        <p id="intro2">★ A continuació, pots calcular la velocitat als eixos, l'altura màxima, la distància total i el temps total del tir parabòlic introduint la velocitat inicial i l'angle de llançament.</p>
+        
+        <div class="grid-container">
+            <div class="velocitats">
+                <h3>Velocitat als eixos:</h3>
+                <input type="number" id="velocitat" placeholder="Velocitat inicial (m/s)">
+                <input type="number" id="angle" placeholder="Angle de llançament (graus)">
+            
+                <button id="Sara" onclick="set_sara()"> Introduir dades</button>
+                <h4 id="resSara">El resultat es mostrarà aquí</h4>
+            </div>
+
+            <div class="alturaMaxima">
+                <h3>Altura màxima:</h3>
+                <input type="number" id ="velocitath" placeholder="Velocitat inicial (m/s)">
+                <input type="number" id ="angleh" placeholder="Angle de llançament (graus)">
+                <button id="mec" onclick="set_mary()"> Introduir dades</button>
+                <h4 id="mary">El resultat es mostrarà aquí</h4>
+            </div>
+            <div class="abast">
+                <h3>Distància total (abast):</h3>
+                <input type="number" id ="velocitatA" placeholder="Velocitat inicial (m/s)">
+                <input type="number" id ="angleA" placeholder="Angle de llançament (graus)">
+                <button id="mec" onclick="set_abast()"> Introduir dades</button>
+                <h4 id="loya">El resultat es mostrarà aquí</h4>
+            </div>
+
+            <div class="temps">
+                <h3>Temps total:</h3>
+                <input type="number" id ="velocitatT" placeholder="Velocitat inicial (m/s)">
+                <input type="number" id ="angleT" placeholder="Angle de llançament (graus)">
+                <button id="mec" onclick="set_temps()"> Introduir dades</button>
+                <h4 id="juan">El resultat es mostrarà aquí</h4>
+            </div>
+        </div>
+        
+        
+       
+        
+
+        <!--<select id="idioma" onchange="canvi_idioma()">
+            <option value="catala">Català</option>
+            <option value="castella">Castellà</option>
+            <option value="angles">Anglès</option>
+        </select>-->
+
+        <footer>
+
+            <p>blablablableblebleblublublu</p>
+
+        </footer>
+
+
+        <script src="script.js"> </script>
+    </body>
+</html>

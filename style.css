@@ -1,0 +1,489 @@
+
+:root{
+    interpolate-size: allow-keywords;
+}
+
+input[type="number"]::-webkit-inner-spin-button,
+input[type="number"]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+}
+
+body {
+    background-color: #1A1A1A ;
+    margin: 0px;
+    font-family: "", sans-serif;
+}
+
+#prova{
+    margin-left: 20px;
+    color: red;
+}
+
+#logo{
+    width: 60px;
+    height: auto;
+    margin-left: 10px;
+    margin-top: 10px;
+    position: relative;
+    bottom: 20px;
+    right: 20px;
+    border-right: 2px solid #e6c475;
+    border-top-right-radius: 10px;
+}
+#cap{
+  
+    color: #EDEDED;
+    background-color: #faf6ed00;;
+    font-family: "Roboto Mono",Times, serif;
+
+    margin-top: 0px;
+    font-family: "Roboto Mono",times;
+    position: relative;
+    top:5px;
+    right: 10px;
+    height: 20px;
+    
+    
+}
+#topLine{
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-gap: 0px;
+    background-color: #2C1609;
+    padding: 10px;
+    margin-bottom: 0px;
+    height: 40px;
+    border-bottom: 4px solid #a1750d;
+}
+
+/*GRID*/
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 10px;
+    padding: 10px;
+}
+
+p{
+    font-family: "", sans-serif;
+}
+
+
+#intro {
+    font-size: 15px;
+    font-family: "", sans-serif;
+    color: #ffff;
+    padding-left: 10px;
+    margin-right: 10px;
+    text-align: justify;
+}
+
+
+/* INPUTS Y BOTONES */
+
+#iniciar {
+    
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+h3{
+    padding: 7px;
+    margin-bottom:5px;
+    margin-left:-5px;
+    margin-top:-4px;
+    margin-right:-10px;
+    background-color: #fbb001d7;
+    color: #242322;
+    
+    border-top-left-radius: 15px;
+    border-top-right-radius: 15px;
+    border-top: 2px solid #a1750d;
+    font-family: "", sans-serif;
+    font-weight: 600;
+
+}
+
+
+#intro2{
+    font-size: 17px;
+    font-family: "", sans-serif;
+    font-weight: bold;
+    color: #ffffff;
+    margin-left: 12px;
+    margin-top: 10px;
+    text-align: justify;
+    
+}
+
+.velocitats input, button, #angleh, #velocitath, #velocitatA, #angleA, #angleT, #velocitatT{
+    margin-bottom: 5px;
+    margin-right: 5px;
+    padding: 5px;
+    border-radius: 5px;
+    border: 1px solid #CCC;
+    background-color: /*#f7efdf*/#e3e3d7;
+    font-family: "", sans-serif;
+    
+}
+/* CAJAS DE RESULTADOS */
+#resSara, #mary, #loya, #juan {
+    margin-top: 10px;
+    padding: 3px;
+
+    background-color: #e3e3d7;
+    color: #333;
+
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    
+    font-size: 13px;
+    font-family: "", sans-serif;
+}
+
+/*CUADROS DE CALCULO*/
+
+.velocitats, .alturaMaxima, .abast, .temps {
+    background-color: /*#b0a585*/#2C1609;
+    border: 2px solid #a1750d;
+    border-top-left-radius: 15px;
+    border-bottom-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding: 10px;
+
+    padding-top: 3px;
+    padding-left: 5px;
+    clip-path: polygon(0% 0%,calc(100% - 20px) 0%, 100% 15%, calc(100% - 0px) 100%, 0% 100%);
+        
+}
+
+
+
+/*PONER LOS CUADROS LADO A LADO!!!!!!*/
+
+/*SIMULADOR*/
+
+dialog{
+    border-radius:10px;
+    border-color: orange;
+    background-color: #ece29a;
+}
+
+dialog ::backdrop{
+    background-color: #2f2c2c31;
+    backdrop-filter: blur(50px);
+}
+
+
+#simInfo{
+    padding-left: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    font-family: '', sans-serif;
+    
+}
+.dibuix {
+  max-width: 800px;
+  margin-left: 10px;
+  background: /*#459fe9 *//*#88b0d8*/linear-gradient(#1f4fc0, #799bec) ;
+  border: 2px solid #807acd;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.fullSim {
+    margin-right: 10px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(418px, 1fr));
+    grid-template-rows: repeat(auto-fit, 1fr);
+    gap: 7px;
+    
+}
+
+#vSimulador, #angSim, #aSim, #iniciar, #reiniciar {
+    margin-top: 10px;
+    margin-right: 7px;
+    padding: 5px 10px;
+    background-color: #e3e3d7;
+    color: #1F2937;
+    border: none;
+    border-radius: 5px;
+    font-family: "", sans-serif;
+    cursor: pointer;
+    max-height: 30px;
+
+    
+    
+}
+
+.simInputs { /*caixa on s'introdueixen les dades */
+    position:relative;
+    display: grid;
+   
+    margin-left: 7px;
+    margin-right: 5px;
+    margin-top: 0px;
+    padding-left: 5px;
+    padding-bottom:10px;
+    background-color: #2C1609;
+    border-radius: 12px;
+    border: 2px solid #a1750d;
+
+    grid-template-rows: 40px 40px 40px;
+    grid-template-columns: 1fr 1fr;
+    
+}
+
+.simLabel {
+    display:inline-block;
+    height: 100%;
+
+    background-color: #fbb001e0;
+    border-radius: 4px;
+    border: 1px solid #a1750d;
+    color: #1b1a1a;
+
+    font-size: 14px;
+    font-family: "", sans-serif;
+    font-weight: 600;
+
+    margin-top: 10px;
+    margin-bottom: 2px;
+    margin-right: 7px;
+    
+
+    padding-top: 3px;
+    padding-left: 5px;
+    clip-path: polygon(0% 0%,calc(100% - 16px) 0%, 100% 50%, calc(100% - 0px) 100%, 0% 100%);
+    
+}
+.simbuttons {
+    
+    display: grid;
+    background-color: #2C1609;
+    border: 2px solid #a1750d;
+    grid-template-rows: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 0px;
+    margin-top: 5px;
+    margin-left: 7.5px;
+    margin-right: 5px;
+    border-radius: 9px;
+    padding-bottom:5px;
+    padding-left: 5px;
+}
+
+
+#ajudaBtn{
+    display: inline-block;
+    width: 10%;
+    height: 30px;
+
+    margin-left: auto;
+    margin-top:5px;
+    margin-bottom:-14px;
+    position: relative;
+    
+
+
+    margin-right:7px;
+    background-color: #a1750d;
+    border-color:#b79547;
+   
+    
+}
+
+
+.buttonBox{
+    position: relative;
+
+    display: grid;
+    background-color: inherit;
+    grid-template-rows: 1fr ;
+    grid-template-columns: 1fr;
+    margin-left:4px;
+    
+}
+
+#smile {
+    position: absolute;
+    left: 60%;
+    top:35%;
+
+    max-width: 35%;
+    max-height: 65%;
+    width: auto;
+    height: auto;
+    
+    object-fit: contain;
+}
+
+@media (max-width: 853px){
+    #smile{
+        display:none;
+    }
+}
+
+.imputsSim{
+    position: relative;
+    bottom: 12px;
+    
+    
+}
+
+
+
+
+.datos-simulacion {
+    background: #292a2d;
+    color: white;
+    border: 2px solid #636467;
+    
+    border-radius: 15px;
+
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top:5px;
+    
+    position: relative;
+    
+    width: 97%;
+    height: 150px;
+
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+
+    
+}
+
+
+
+.datos-simulacion h3 {
+    grid-column: 1 / -1;
+    margin: 0 0 10px;
+    margin-bottom: 0px;
+
+    padding-top: 3px;
+    padding-left: 5px;
+    clip-path: polygon(0% 0%,calc(100% - 16px) 0%, 100% 50%, calc(100% - 0px) 100%, 0% 100%);
+}
+
+.datos-simulacion label {
+    height: 10px;
+    font-size: 14px;
+    padding-left: 7px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+@media (max-width: 500px) {
+    .datos-simulacion {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+#simExtern {
+    display: grid;
+    margin-top: 10px;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    padding: 12px;
+    
+}
+
+
+
+/* ACORDEONES*/
+/* Animación suave para todos los <details> */
+details::details-content {
+    display: block;
+    block-size: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition: block-size 0.35s ease, 
+    opacity 0.3s ease, 
+    content-visibility 0.35s allow-discrete;
+}
+
+details[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+}
+
+/* rotación de la flecha del summary */
+details summary {
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: bold;
+    color: #EDEDED;
+}
+
+details summary::-webkit-details-marker {
+    display: none;
+}
+
+details summary::before {
+    content: "▶";
+    font-size: 12px;
+    transition: transform 0.3s ease;
+}
+
+details[open] summary::before {
+    transform: rotate(90deg);
+}
+
+/*------------------------------------------------------*/
+
+
+.acordeon{
+    background-color: #383B40;
+
+    border: 4px solid #383B40;
+    border-radius: 7px;
+}
+#acordeon1{
+    
+    
+    background-color: #383B40;
+}
+#llegenda{
+    
+    background-color: none;
+    border-radius: 15px;
+
+}
+
+
+
+.fletxa{
+    color:#ffff;
+    
+    padding-left: 7px;
+    margin-top: 10px;
+    padding-top: 5px;
+    margin-bottom: 5px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+
+footer{
+    text-align: right;
+    color:#1b1b1b;
+}
+
+.color1{color: #2C1609; } /*marró caixa (?)*/
+.color2{color: #fbb001e0 ;} /*groc caixa*/
+.color3{color: #a1750d;} /*color borde caixa groga*/
