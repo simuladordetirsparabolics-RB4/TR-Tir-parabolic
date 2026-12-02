@@ -417,37 +417,3 @@ document.getElementById("reiniciar").onclick = () => {
 
 // Preparar una simulación inicial
 calcularSimulacion();
-
-
-
-/*function smile_onoff (){
-  const smile = getElementById(smile)
-
-  if (smile.hidden == true){
-    smile.hidden = false;
-  } else if (smile.hidden == false)
-    smile.hidden = true;
-}
-
-function imgSize (){
-  const mec = getElementById(smile).width;
-  var width = 10;
-
-}
-
-function set_smile (){
-  var box = getElementById(caixa_1);
-  var bWidth = box.width;
-  var bHeight = box.height;
-
-  if (bWidth >= 418 && bHeight >= 300){
-    smile_onoff();
-
-  }
-
-}
-
-function print_caro(){
-  const caro = getElementById(prova);
-  caro.textContent = smile_onoff();
-}*/
