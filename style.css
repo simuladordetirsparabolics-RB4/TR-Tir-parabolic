@@ -382,6 +382,9 @@ canvas {
     .datos-simulacion {
         grid-template-columns: 1fr;
     }
+    h1{
+        font-size: 20px;
+        overflow: hidden;
 }
 
 
