@@ -179,7 +179,7 @@ dialog{
     background-color: #ece29a;
 }
 
-dialog ::backdrop{
+dialog::backdrop{
     background-color: #2f2c2c31;
     backdrop-filter: blur(50px);
 }
@@ -379,9 +379,7 @@ canvas {
 }
 
 @media (max-width: 500px) {
-    .datos-simulacion {
-        grid-template-columns: 1fr;
-    }
+    .datos-simulacion { grid-template-columns: 1fr; }
     h1{
         font-size: 20px;
         overflow: hidden;
@@ -397,8 +395,6 @@ canvas {
     padding: 12px;
     
 }
-
-
 
 /* ACORDEONES*/
 /* Animación suave para todos los <details> */
